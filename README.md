@@ -48,6 +48,7 @@ Please feel free to send me [pull requests](https://github.com/thaoshibe/awesome
 | [PairedCycleGAN: Asymmetric Style Transfer for Applying and Removing Makeup](https://adoberesearch.ctlprojects.com/wp-content/uploads/2018/04/CVPR2018_Paper3623_Chang.pdf)| CVPR |2018 |
 |[Makeup like a superstar: Deep Localized Makeup Transfer Network](https://arxiv.org/abs/1604.07102)| IJCA| 2016| |
 |— **arXiv** —|
+| [IrisMix: Compositional Makeup Transfer and Editing with Layered Diffusion](https://arxiv.org/abs/2611.35956) | arXiv | 2026 | [Page](https://ming053l.github.io/IrisMix/), [Code](https://github.com/ming053l/IrisMix) |
 | [MAD: Makeup All-in-One with Cross-Domain Diffusion Model](https://basiclab.github.io/MAD/)| arXiv | 2025 ||
 | [Gorgeous: Create Your Desired Character Facial Makeup from Any Ideas](https://arxiv.org/abs/2404.13944) | arXiv|2024||
 |[Stable-Makeup: When Real-World Makeup Transfer Meets Diffusion Model](https://arxiv.org/pdf/2403.07764.pdf) | arXiv|2024||
@@ -76,6 +77,7 @@ Please feel free to send me [pull requests](https://github.com/thaoshibe/awesome
 
 | Name     | Year     | #imgs    | Link     | Note     |
 |:-------- |:--------:|:--------:|:--------:|:--------:|
+|LayerBeauty | 2026 | 18,067 pairs | [Hugging Face](https://huggingface.co/datasets/ming0531/LayerBeauty) | w/ [IrisMix](https://ming053l.github.io/IrisMix/), synthetic faces, bare face + makeup layer per pair, 2 subsets, CC BY-NC 4.0 (gated)|
 |Color-Pattern-Makeup Datasets | 2021 | 577-5555 | [GitHub](https://github.com/VinAIResearch/CPM#datasets)| w/ [CPM](https://thaoshibe.github.io/CPM), 4 subsets|
 |Makeup-Wild| 2020    |   772    | [OneDrive](https://buaaeducn-my.sharepoint.com/personal/jiangwentao_buaa_edu_cn/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjiangwentao_buaa_edu_cn%2FDocuments%2FMakeup-Wild%2Ezip&parent=%2Fpersonal%2Fjiangwentao_buaa_edu_cn%2FDocuments&originalPath=aHR0cHM6Ly9idWFhZWR1Y24tbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvamlhbmd3ZW50YW9fYnVhYV9lZHVfY24vRWNSTmtGMmJGWTlBb21mTWZ5ZF9CMkFCVXlaN1B0U2VZb3FGSktKYlZ2d01IZz9ydGltZT1FM3dBc3RtMjJFZw)|w/ [PSGAN](https://github.com/wtjiang98/PSGAN)|
 |LADN Makeup | 2019 | 635 | [Drive](https://drive.google.com/file/d/1gygDQarCOZ7E4qptvTyYF_iZNxsJ4WnI/view)| w/ [LADN](https://github.com/wangguanzhi/LADN)|
